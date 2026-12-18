@@ -122,3 +122,9 @@ Developed for the Object-Oriented Programming course at Tunis Business School, U
 **Instructor:** Ameni Azzouz
 
 **Academic Year:** 2026-2027
+
+## Documentation
+
+The technical report includes the system architecture, UML class diagrams, object-oriented design, analysis rules, and testing methodology.
+
+[Read the Technical Report](docs/Project_Report.pdf)
