@@ -4,6 +4,7 @@
 ![Maven](https://img.shields.io/badge/Maven-Build-C71A36)
 ![JUnit](https://img.shields.io/badge/JUnit-5-25A162)
 ![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+[![Java CI](https://github.com/Ayshahriz77/personal-finance-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Ayshahriz77/personal-finance-assistant/actions/workflows/ci.yml)
 
 A Java-based personal finance and budgeting application featuring explainable spending analysis, budget monitoring, and personalized savings recommendations through a console application and an interactive web dashboard.
 
