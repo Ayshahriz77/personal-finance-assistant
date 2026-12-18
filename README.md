@@ -1,276 +1,124 @@
-# personal-finance-assistant
+# Personal Finance Assistant
 
-A rule-based personal finance and budgeting application built with Java, OOP design patterns, and an interactive web interface.
+![Java](https://img.shields.io/badge/Java-17+-ED8B00)
+![Maven](https://img.shields.io/badge/Maven-Build-C71A36)
+![JUnit](https://img.shields.io/badge/JUnit-5-25A162)
+![Version](https://img.shields.io/badge/Version-1.0.0-blue)
 
+A Java-based personal finance and budgeting application featuring explainable spending analysis, budget monitoring, and personalized savings recommendations through a console application and an interactive web dashboard.
 
+## Features
 
+- Income and expense management
+- Manual and automatic transaction categorization
+- Monthly budget monitoring
+- Unusual spending detection and alerts
+- Savings goal management
+- Prioritized savings recommendations
+- Configurable analysis strategies
+- Interactive web dashboard and console interface
 
-
-\# Personal Finance Assistant
-
-
-
-!\[Java](https://img.shields.io/badge/Java-17+-ED8B00?logo=openjdk)
-
-!\[Maven](https://img.shields.io/badge/Maven-Build-C71A36?logo=apachemaven)
-
-!\[JUnit](https://img.shields.io/badge/JUnit-5-25A162?logo=junit5)
-
-!\[Version](https://img.shields.io/badge/Version-1.0.0-blue)
-
-
-
-A Java-based personal finance and budgeting application that provides explainable spending analysis, budget monitoring, and personalized savings recommendations through a console application and an interactive web dashboard.
-
-
-
-\## Features
-
-
-
-\- Income and expense management
-
-\- Manual and automatic transaction categorization
-
-\- Monthly budgets and expenditure tracking
-
-\- Unusual spending detection and alerts
-
-\- Savings goal management
-
-\- Prioritized savings recommendations
-
-\- Configurable financial analysis strategies
-
-\- Interactive web interface and console application
-
-
-
-\## Technology Stack
-
-
+## Technology Stack
 
 | Technology | Purpose |
-
-|---|---|
-
-| Java 17+ | Application logic |
-
+| --- | --- |
+| Java 17+ | Core application logic |
 | Maven | Build and dependency management |
-
 | JUnit 5 | Automated testing |
-
 | HTML, CSS, JavaScript | Web interface |
-
 | Java HTTP Server | Local web server |
-
 | BigDecimal | Precise monetary calculations |
 
+## Architecture and Design
 
+The application follows object-oriented programming principles and separates financial domain models, analysis strategies, services, and user interfaces.
 
-\## Architecture and Design
+The Strategy design pattern allows different implementations of transaction categorization, spending analysis, and savings recommendations to be selected at runtime.
 
+### Design Principles
 
+- Encapsulation
+- Abstraction
+- Inheritance
+- Polymorphism
+- Separation of concerns
+- Extensibility
 
-The application follows object-oriented programming principles and separates financial domain models, analysis strategies, application services, and user interfaces.
+## Explainable Decision Support
 
+The application uses transparent, configurable financial rules rather than external AI services or machine learning models.
 
+Each recommendation and spending alert is generated from identifiable rules.
 
-The Strategy design pattern enables different implementations of transaction categorization, spending analysis, and savings recommendations to be selected at runtime.
+## Getting Started
 
+### Prerequisites
 
+- Java Development Kit 17 or later
+- Apache Maven
 
-Key design principles:
+### Build
 
+    mvn compile
 
+### Run the Web Application
 
-\- Encapsulation
-
-\- Abstraction
-
-\- Inheritance
-
-\- Polymorphism
-
-\- Separation of concerns
-
-\- Extensibility through strategy interfaces
-
-
-
-\## Explainable Decision Support
-
-
-
-The application uses transparent, configurable financial rules rather than machine learning models or external AI services.
-
-
-
-Each alert and recommendation is generated from identifiable rules, allowing users to understand the reasoning behind the application's suggestions.
-
-
-
-\## Getting Started
-
-
-
-\### Prerequisites
-
-
-
-\- Java Development Kit (JDK) 17 or later
-
-\- Apache Maven
-
-
-
-\### Build the Application
-
-
-
-```bash
-
-mvn compile
-
-```
-
-
-
-\### Run the Web Application
-
-
-
-```bash
-
-java -cp target/classes FinanceServer
-
-```
-
-
+    java -cp target/classes FinanceServer
 
 Open http://localhost:8080 in your browser.
 
+### Run the Console Application
 
+    java -cp target/classes FinanceApplication
 
-\### Run the Console Application
+### Run Demonstration Scenarios
 
+    java -cp target/classes FinanceApplication --demo
 
+## Testing
 
-```bash
+The project contains 57 JUnit tests and 16 additional standalone validation checks.
 
-java -cp target/classes FinanceApplication
+Test coverage includes:
 
-```
-
-
-
-\### Run Demonstration Scenarios
-
-
-
-```bash
-
-java -cp target/classes FinanceApplication --demo
-
-```
-
-
-
-\## Testing
-
-
-
-The project includes 57 JUnit tests and 16 additional standalone validation checks covering:
-
-
-
-\- Account balance and transaction validation
-
-\- Budget calculations and spending thresholds
-
-\- Financial goal progress
-
-\- Recommendation strategies
-
-\- Spending alerts
-
-\- Boundary conditions and invalid inputs
-
-
+- Transactions and account balances
+- Budget calculations
+- Spending thresholds and alerts
+- Financial goals
+- Recommendation strategies
+- Boundary conditions and invalid inputs
 
 Run the JUnit test suite:
 
+    mvn test
 
+## Project Structure
 
-```bash
+| Path | Description |
+| --- | --- |
+| src/ | Java application source code |
+| tests/ | Automated tests and fixtures |
+| web/ | Web interface |
+| pom.xml | Maven configuration |
+| .gitignore | Git exclusion rules |
 
-mvn test
+## Current Limitations
 
-```
+- Financial data is stored in memory.
+- The application runs locally.
+- Recommendations are rule-based.
 
+## Contributors
 
+- Aicha Hriz
+- Malek Omri
+- Yomna Brahmi
+- Rihem Abdelmoumen
 
-\## Project Structure
+## Academic Context
 
+Developed for the Object-Oriented Programming course at Tunis Business School, University of Tunis.
 
+**Instructor:** Ameni Azzouz
 
-```text
-
-personal-finance-assistant/
-
-├── src/          # Java source code
-
-├── tests/        # Automated tests and test fixtures
-
-├── web/          # Web interface
-
-├── pom.xml       # Maven configuration
-
-├── .gitignore
-
-└── README.md
-
-```
-
-
-
-\## Current Limitations
-
-
-
-\- Financial data is stored in memory and resets when the application stops.
-
-\- The application runs locally without external banking integrations.
-
-\- Recommendations are rule-based, with no external AI dependencies.
-
-
-
-\## Contributors
-
-
-
-\- Aicha Hriz
-
-\- Malek Omri
-
-\- Yomna Brahmi
-
-\- Rihem Abdelmoumen
-
-
-
-\## Academic Context
-
-
-
-Developed as part of the Object-Oriented Programming course at Tunis Business School, University of Tunis.
-
-
-
-\*\*Instructor:\*\* Ameni Azzouz  
-
-\*\*Academic year:\*\* 2026–2027
-
-
-
+**Academic Year:** 2026-2027
